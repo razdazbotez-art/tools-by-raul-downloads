@@ -1,16 +1,20 @@
 # Tools by Raul downloads
 
-## Approved 0.8.231
+## Approved 0.8.250
 
-The existing 0.8.231 Beta files are promoted unchanged to Approved. Legend block labels omit the prefix through the first ASCII dash; Pano plugin open refreshes the current local viewer URL and registers the saved JPG/JPEG image. Accepted drawing scales, longer line samples and VVC-only Point Cloud behavior remain included.
+The 0.8.250 Beta files are promoted unchanged to Approved. Highlights: Drape2Scan survey sampling can use a Civil 3D surface and a picked boundary; CAD Standards Mapper scans and converts multileader styles. The full notes are on the [0.8.250 release](https://github.com/razdazbotez-art/tools-by-raul-downloads/releases/tag/tools-by-raul-v0.8.250-beta). After rescanning templates with 0.8.250, Mac Mapper needs 0.3.2 or later to open the saved profile.
 
-Run `TBRUPDATE`, select **approved**, click **Check again**, then install and fully close/restart Civil 3D. Approved does not require Advanced Mode. Existing 0.8.231 Beta users already have these exact files and are not offered an equal-version reinstall; select Approved for future checks.
+Run `TBRUPDATE`, select **approved**, click **Check again**, then install and fully close/restart Civil 3D. Approved does not require Advanced Mode. Existing 0.8.250 Beta users already have these exact files and are not offered an equal-version reinstall.
 
-For a first installation: [Civil 3D 2024](https://github.com/razdazbotez-art/tools-by-raul-downloads/releases/download/tools-by-raul-v0.8.231-beta/TBR-2024-v0.8.231.zip) or [Civil 3D 2026.2.2 or later](https://github.com/razdazbotez-art/tools-by-raul-downloads/releases/download/tools-by-raul-v0.8.231-beta/TBR-2026-v0.8.231.zip). The existing tag and five asset files are retained. Close Civil 3D, extract and run `Install-ToolsByRaulBundle.cmd`; follow the existing bundle's installation notes.
+For a first installation: [Civil 3D 2024](https://github.com/razdazbotez-art/tools-by-raul-downloads/releases/download/tools-by-raul-v0.8.250-beta/TBR-2024-v0.8.250.zip) or [Civil 3D 2026.2.2 or later](https://github.com/razdazbotez-art/tools-by-raul-downloads/releases/download/tools-by-raul-v0.8.250-beta/TBR-2026-v0.8.250.zip). Close Civil 3D, extract and run `Install-ToolsByRaulBundle.cmd`.
 
-Beta 0.8.234 tests the polished QC command ribbon and complete dockable QC Dashboard, retaining the reviewer/editor/backchecker workflow. Use the existing Advanced Mode Beta opt-in and the Beta234 OWNER-TEST.md guide on disposable drawing copies. Native appearance, docking, focus and workflow persistence require actual owner observation; source/package qualification is not that proof. Approved remains unchanged0.8.231 and legacy Test remains0.8.205.
+## Beta 0.8.250
 
-Previous Beta233 retained Submittal Prep Purge Styles completion tracking and intentional repeated passes; its original release assets and evidence remain available. Native scheduler/dialog incident cure is not inferred by this QC release.
+Beta currently offers the same 0.8.250 files as Approved. Beta requires Advanced Mode.
+
+## Previous Approved 0.8.231 (retained history)
+
+0.8.231 remains available: [Civil 3D 2024](https://github.com/razdazbotez-art/tools-by-raul-downloads/releases/download/tools-by-raul-v0.8.231-beta/TBR-2024-v0.8.231.zip) or [Civil 3D 2026.2.2 or later](https://github.com/razdazbotez-art/tools-by-raul-downloads/releases/download/tools-by-raul-v0.8.231-beta/TBR-2026-v0.8.231.zip).
 
 ## Previous Approved 0.8.219 (retained history)
 
@@ -18,7 +22,7 @@ GIS Import allows up to **2,000 returned features per service layer**, removing 
 
 Manual Coverage now checks compatible installed MapGuide coordinate methods instead of requiring one exact Civil 3D update version. The owner reports that GIS Import and Manual Coverage both work, including a GIS import of over 4,000 features, on their setup.
 
-Run `TBRUPDATE`, select **approved**, click **Check again**, then install and restart Civil 3D. Existing 0.8.219 Beta users already have the same files and do not need to reinstall; select Approved for future updates.
+The updater no longer offers 0.8.219: the Approved channel now offers 0.8.250 (see above). To install 0.8.219 itself, use the files below.
 
 For a first installation: [Civil 3D 2024](https://github.com/razdazbotez-art/tools-by-raul-downloads/releases/download/tools-by-raul-v0.8.219-beta/TBR-2024-v0.8.219.zip) or [Civil 3D 2026](https://github.com/razdazbotez-art/tools-by-raul-downloads/releases/download/tools-by-raul-v0.8.219-beta/TBR-2026-v0.8.219.zip). The original tag is retained so existing links keep working. Close Civil 3D, extract and run `Install-ToolsByRaulBundle.cmd`. Remove the old standalone Detail Enlargement bundle before installation. Civil 3D 2026 requires 2026.2.2 or later.
 
